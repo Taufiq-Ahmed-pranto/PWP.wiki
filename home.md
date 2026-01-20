@@ -1,6 +1,6 @@
 |**Programmable Web Project** <br/>   *Spring 2026*||
 |:--------------------------------------: |:----                      
-|**Project title** |     |                       
+|**Pi Security Camera - RESTful Motion Detection** |     |                       
 |Taufiq Ahmed|          |                 
 |Akash Bappy name|          |                
 |Mesbaul Islam|          |                   
