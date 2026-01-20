@@ -1,9 +1,9 @@
 |**Programmable Web Project** <br/>   *Spring 2026*||
 |:--------------------------------------: |:----                      
 |**Project title** |     |                       
-|Taufiq|          |                 
-|Author 2 name|          |                
-|Author 3 name|          |                   
+|Taufiq Ahmed|          |                 
+|Akash Bappy name|          |                
+|Mesbaul Islam|          |                   
 |Author 4 name|          |                               
 |Evaluation mode |       |
 |API repo|               |
